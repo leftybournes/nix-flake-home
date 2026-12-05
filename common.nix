@@ -192,7 +192,6 @@
 
       # libraries
       libheif
-      mtpfs
 
       # lua
       lua
