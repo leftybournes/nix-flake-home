@@ -228,6 +228,7 @@
       jq
       ledger
       nodejs_24
+      pi-coding-agent
       pkg-config
       vue-language-server
     ];
