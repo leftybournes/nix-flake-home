@@ -16,7 +16,6 @@
       gnome-connections
       gnome-maps
       gnome-music
-      gnome-photos
       totem
     ];
 
