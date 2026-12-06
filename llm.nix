@@ -8,8 +8,9 @@
   ...
 }:
 {
-  services.ollama = {
+  services.llama-cpp = {
     enable = true;
-    package = pkgs.ollama-vulkan;
+    package = pkgs.llama-cpp-vulkan;
+  };
   };
 }
