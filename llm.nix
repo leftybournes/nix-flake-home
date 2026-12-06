@@ -12,5 +12,10 @@
     enable = true;
     package = pkgs.llama-cpp-vulkan;
   };
+
+  environment = {
+    systemPackages = with pkgs; [
+      pi-coding-agent
+    ];
   };
 }
